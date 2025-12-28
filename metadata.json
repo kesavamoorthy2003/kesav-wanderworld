@@ -1,0 +1,7 @@
+{
+  "name": "Kesav WanderWorld - Dindigul's Premier Travel Agency",
+  "description": "A high-end, immersive 3D travel agency website featuring cinematic parallax effects, glassmorphism UI, and global destination booking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
